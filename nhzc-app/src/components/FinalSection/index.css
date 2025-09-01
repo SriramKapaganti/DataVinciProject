@@ -1,0 +1,118 @@
+.product-details {
+  width: 650px;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+  color: #333;
+  margin-top: 25px;
+}
+
+.reward-section {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.reward-icon {
+  width: 24px;
+  height: 24px;
+  margin-right: 8px;
+}
+
+.reward-points {
+  background: #ffcc00;
+  padding: 4px 8px;
+  border-radius: 50%;
+  font-weight: bold;
+  margin: 0 8px;
+}
+
+.reward-section a {
+  color: #333;
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+.delivery-section {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+}
+
+.delivery-section h4 {
+  font-size: 13px;
+  letter-spacing: 1px;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.afterpay-section {
+  margin: 15px 0;
+}
+
+.afterpay-logo {
+  height: 18px;
+  margin-left: 4px;
+}
+
+.umf-section h4,
+.taste-section h4 {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.umf-scale {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 15px;
+}
+
+.umf {
+  border-bottom: 3px solid;
+  padding-bottom: 4px;
+  font-size: 12px;
+  cursor: pointer;
+  opacity: 0.7;
+}
+
+.umf.active {
+  font-weight: bold;
+  opacity: 1;
+}
+
+/* Different colors for each UMF */
+.umf-10 {
+  border-color: #ff9800;
+}
+.umf-15 {
+  border-color: #f44336;
+}
+.umf-20 {
+  border-color: #9c27b0;
+}
+.umf-24 {
+  border-color: #8e24aa;
+}
+.umf-26 {
+  border-color: #03a9f4;
+}
+.umf-28 {
+  border-color: #4caf50;
+}
+.umf-30 {
+  border-color: #8bc34a;
+}
+
+.taste-slider {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.taste-slider input[type="range"] {
+  width: 60%;
+  margin: 0 10px;
+}

@@ -1,0 +1,133 @@
+.nav-container {
+  min-width: 1440px;
+  height: 126.55000305175781px;
+  opacity: 1;
+}
+.Nav-Bar {
+  min-width: 1360px;
+  height: 126.55000305175781px;
+  opacity: 1;
+  left: 40px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+}
+.Manuka-caption {
+  width: 260.88999938964844px;
+  height: 40.79999923706055px;
+  opacity: 1;
+  top: 26px;
+  border-radius: 50px;
+  border-width: 1px;
+  border-style: solid;
+}
+.head-caption {
+  width: 220.49000549316406px;
+  height: 15.199999809265137px;
+  opacity: 1;
+  top: 12.8px;
+  left: 20.8px;
+  font-family: Segoe UI;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 13px;
+  leading-trim: NONE;
+  line-height: 14.3px;
+  letter-spacing: 1.95px;
+  vertical-align: middle;
+  text-transform: uppercase;
+  margin-left: 25px;
+}
+.caption-section {
+  width: 522.5px;
+  height: 91.4000015258789px;
+  opacity: 1;
+  top: 17.58px;
+  left: 30px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+}
+.Menu {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  width: 198.57000732421875px;
+  height: 91.4000015258789px;
+  opacity: 1;
+  left: 318.45px;
+}
+.option {
+  width: 41.099998474121094px;
+  height: 20.799999237060547px;
+  opacity: 1;
+  top: 34.8px;
+  left: 22px;
+  color: black;
+  text-decoration: none;
+  font-family: Segoe UI;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  leading-trim: NONE;
+  line-height: 23.4px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+.App-Title {
+  width: 200px;
+  height: 102.55000305175781px;
+  angle: 0 deg;
+  opacity: 1;
+  top: 12px;
+  left: 572.5px;
+}
+.Title-Link {
+  text-decoration: none;
+  color: black;
+  font-size: 18px;
+  font-family: "Roboto";
+}
+.Title {
+  font-size: 15px;
+  word-spacing: 1px;
+  letter-spacing: 3px;
+  text-align: center;
+  font-family: cursive;
+  font-weight: 100;
+}
+.App-Logo {
+  height: 40px;
+  margin-left: 55px;
+}
+.Menu-info {
+  width: 331.3299865722656px;
+  height: 91.4000015258789px;
+  angle: 0 deg;
+  opacity: 1;
+  top: 17.58px;
+  left: 841.36px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+}
+.icon-option {
+  width: 44px;
+  height: 44px;
+  opacity: 1;
+  top: 41.28px;
+  left: 1196.14px;
+  margin-top: 15px;
+}
+.icon {
+  width: 24px;
+  height: 24px;
+  angle: 0 deg;
+  opacity: 1;
+  top: 10px;
+  left: 10px;
+}
